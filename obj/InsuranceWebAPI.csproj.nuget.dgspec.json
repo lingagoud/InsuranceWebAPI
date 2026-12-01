@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\linga\\OneDrive\\Desktop\\INSURANCE-main\\InsuranceWebAPI-main\\InsuranceWebAPI.csproj": {}
+    "C:\\Users\\linga\\source\\repos\\InsuranceWebAPI\\InsuranceWebAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\linga\\OneDrive\\Desktop\\INSURANCE-main\\InsuranceWebAPI-main\\InsuranceWebAPI.csproj": {
+    "C:\\Users\\linga\\source\\repos\\InsuranceWebAPI\\InsuranceWebAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\linga\\OneDrive\\Desktop\\INSURANCE-main\\InsuranceWebAPI-main\\InsuranceWebAPI.csproj",
+        "projectUniqueName": "C:\\Users\\linga\\source\\repos\\InsuranceWebAPI\\InsuranceWebAPI.csproj",
         "projectName": "InsuranceWebAPI",
-        "projectPath": "C:\\Users\\linga\\OneDrive\\Desktop\\INSURANCE-main\\InsuranceWebAPI-main\\InsuranceWebAPI.csproj",
+        "projectPath": "C:\\Users\\linga\\source\\repos\\InsuranceWebAPI\\InsuranceWebAPI.csproj",
         "packagesPath": "C:\\Users\\linga\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\linga\\OneDrive\\Desktop\\INSURANCE-main\\InsuranceWebAPI-main\\obj\\",
+        "outputPath": "C:\\Users\\linga\\source\\repos\\InsuranceWebAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\linga\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -26,6 +26,7 @@
         },
         "frameworks": {
           "netcoreapp3.1": {
+            "framework": "netcoreapp3.1",
             "targetAlias": "netcoreapp3.1",
             "projectReferences": {}
           }
@@ -34,10 +35,17 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "netcoreapp3.1": {
+          "framework": "netcoreapp3.1",
           "targetAlias": "netcoreapp3.1",
           "dependencies": {
             "Microsoft.AspNetCore.Cryptography.KeyDerivation": {
@@ -69,6 +77,10 @@
             "Newtonsoft.Json": {
               "target": "Package",
               "version": "[13.0.1, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[5.6.3, )"
             }
           },
           "imports": [
@@ -77,7 +89,8 @@
             "net47",
             "net471",
             "net472",
-            "net48"
+            "net48",
+            "net481"
           ],
           "assetTargetFallback": true,
           "warn": true,
@@ -89,7 +102,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.409\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403\\RuntimeIdentifierGraph.json"
         }
       }
     }
