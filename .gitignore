@@ -4,3 +4,8 @@ obj/
 
 *.user
 *suo
+
+publish/
+*.zip
+*.pubxml
+*.PublishSettings
