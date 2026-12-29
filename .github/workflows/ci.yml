@@ -14,4 +14,9 @@ jobs:
       - uses: actions/setup-dotnet@v5
         with:
           dotnet-version: '8.0.x'
-      - run: dotnet build InsuranceWebAPI.csproj --configuration Release		
+      - run: dotnet build InsuranceWebAPI.csproj --configuration Release
+      - run: dotnet publish InsuranceWebAPI.csproj --configuration Release --output out
+      - uses: actions/upload-artifact@v6
+        with: 
+        name: webapi
+        path: out	 		
