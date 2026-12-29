@@ -18,5 +18,5 @@ jobs:
       - run: dotnet publish InsuranceWebAPI.csproj --configuration Release --output out
       - uses: actions/upload-artifact@v6
         with: 
-        name: webapi
-        path: out	 		
+          name: webapi
+          path: out	 		
